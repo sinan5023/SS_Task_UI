@@ -1,20 +1,69 @@
+body{
+    padding: 0;
+    margin: 0;
+
+}
+.navbar_container{
+    display: flex;
+    
+}
 #navbar_logo{
-position: absolute;
-top: 3px;
-left: 56px;
 width: 50px;
 height: 50px;
 border-radius: 0px;
 
 }
-#precision_Logo{
-    
-top: 15px;
-left: 114px;
-font-family: Open Sans;
+
+.nav bar_container h2 {
+font-family:Open Sans;
+margin: 0;
 font-size: 18px;
 line-height: 28px;
 font-weight: 600;
 color: #242524FF;
+}
 
+.navbar_container ul{
+
+    display: flex;
+    background: #FFFFFFFF;
+    width: 1440px;
+    height: 56px; 
+}
+
+.navbar_container ul li {
+    text-decoration: none;
+    list-style: none;
+    font-size: 14px;
+    margin-right: 20px;
+    line-height: 22px;
+    font-weight: 400;
+    font-family:Open Sans;
+}
+
+#navbar_button{
+    top: 9px;
+    left: 1249px;
+    width: 135px;
+    height: 36px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Open Sans;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 500;
+    color: #FFFFFFFF;
+    background: #00A3E0FF;
+    opacity: 1;
+    border: none;
+    border-radius: 6px;
+    position: absolute;
+}
+
+#navbar_button:hover{
+    color: #FFFFFFFF;
+background: #0094C9FF;
+transition: 0.3s;
 }
