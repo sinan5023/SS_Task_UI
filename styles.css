@@ -26,7 +26,7 @@ color: #242524FF;
 .navbar_container ul{
 
     display: flex;
-    background: #FFFFFFFF;
+    background:#FFFFFFFF;
     width: 1440px;
     height: 56px; 
 }
