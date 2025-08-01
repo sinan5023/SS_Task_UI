@@ -1,0 +1,20 @@
+#navbar_logo{
+position: absolute;
+top: 3px;
+left: 56px;
+width: 50px;
+height: 50px;
+border-radius: 0px;
+
+}
+#precision_Logo{
+    
+top: 15px;
+left: 114px;
+font-family: Open Sans;
+font-size: 18px;
+line-height: 28px;
+font-weight: 600;
+color: #242524FF;
+
+}
