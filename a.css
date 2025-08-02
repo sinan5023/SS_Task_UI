@@ -1,10 +1,10 @@
 .text {
   position: absolute; 
-  top: 15px; 
-  left: 114px; 
+  top: 333px; 
+  left: 660px; 
   font-family: Open Sans; 
-  font-size: 18px; 
-  line-height: 28px; 
-  font-weight: 600; 
-  color: #242524FF; 
+  font-size: 14px; 
+  line-height: 20px; 
+  font-weight: 400; 
+  color: #8C8D8BFF; 
 }
