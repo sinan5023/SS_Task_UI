@@ -1,10 +1,14 @@
-.text {
+/* Container */
+.container {
   position: absolute; 
-  top: 333px; 
-  left: 660px; 
-  font-family: Open Sans; 
-  font-size: 14px; 
-  line-height: 20px; 
-  font-weight: 400; 
-  color: #8C8D8BFF; 
+  top: 88px; 
+  left: 32px; 
+  width: 256px; 
+  height: 2080px; 
+  background: #FFFFFFFF; 
+  border-radius: 8px; 
+  border-width: 1px; 
+  border-color: #EBEBEAFF; 
+  border-style: solid; 
+  box-shadow: 0px 0px 1px #171a1fD, 0px 0px 2px #171a1f14; 
 }
