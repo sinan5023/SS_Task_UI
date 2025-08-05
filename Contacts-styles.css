@@ -1,0 +1,107 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Open Sans;
+}
+
+.navabar-container {
+  display: flex;
+  justify-content: space-between;
+  background: #ffffffff;
+  height: 56px;
+  margin-left: 56px;
+  margin-right: 56px;
+  box-shadow: 0px 0px 1px #171a1f D, 0px 0px 2px #171a1f14;
+}
+.navbar-first-child {
+  display: flex;
+}
+.navbar-first-child h2 {
+  font-weight: 300;
+}
+.navbar-first-child ul {
+  display: flex;
+}
+.navbar-first-child ul li {
+  text-decoration: none;
+  list-style: none;
+  margin-right: 10px;
+  padding-top: 10px;
+}
+.navbar-first-child ul li a {
+  text-decoration: none;
+  list-style: none;
+  margin-right: 10px;
+  color: black;
+}
+.navbar-image {
+  width: 80px;
+  height: 80px;
+  margin: -10px;
+}
+
+.navbar-second-child button {
+  margin-top: 10px;
+  width: 135px;
+  height: 36px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Open Sans;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 500;
+  color: #ffffffff;
+  background: #00a3e0ff;
+  opacity: 1;
+  border: none;
+  border-radius: 6px;
+}
+.navbar-second-child :hover {
+  color: #ffffffff;
+  background: #0094c9ff;
+}
+.navbar-second-child :hover:active {
+  color: #ffffffff;
+  background: #0083b2ff;
+}
+.navbar-second-child :disabled {
+  opacity: 0.4;
+}
+
+.main-content-container {
+  width: 100%;
+  height: inherit;
+  border: black solid;
+  margin-top: 80px;
+  display: flex;
+  gap: 64px;
+ 
+}
+
+.form-container {
+    margin-left: 112px;
+  border: black solid;
+  width: 576px;
+  height: 945px;
+  background: #ffffffff;
+  border-radius: 12px;
+  border-width: 1px;
+
+  border-style: solid;
+  box-shadow: 0px 0px 1px #171a1f D, 0px 0px 2px #171a1f14;
+}
+
+.faq-container {
+  border: black solid;
+  margin-right: 112px ;
+  width: 576px;
+  height: 945px;
+  background: #ffffffff;
+  border-radius: 12px;
+  border-width: 1px;
+
+  border-style: solid;
+  box-shadow: 0px 0px 1px #171a1f D, 0px 0px 2px #171a1f14;
+}

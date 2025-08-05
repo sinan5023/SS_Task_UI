@@ -1,12 +1,12 @@
 /* Container */
 .container {
   position: absolute; 
-  top: 88px; 
-  left: 32px; 
-  width: 256px; 
-  height: 2080px; 
+  top: 136px; 
+  left: 112px; 
+  width: 576px; 
+  height: 945px; 
   background: #FFFFFFFF; 
-  border-radius: 8px; 
+  border-radius: 12px; 
   border-width: 1px; 
   border-color: #EBEBEAFF; 
   border-style: solid; 
